@@ -24,9 +24,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/Kyuyrii/Meganimus.git
-        tag: '10.0'
-        commit: 55ff2eca134e48a08feb5d0571afe2b5f25239e8
+        tag: '11.0'
+        commit: 482eba86e31523bf0c9bd1665e938f390c7e70e3
     build-commands:
       - make install PREFIX=/app
-    modules:
-      - modules/python3-qtawesome.yaml
